@@ -8,8 +8,9 @@ from pathlib import Path
 import plotly.graph_objects as go
 import plotly.io as pio
 import streamlit as st
+from pathlib import Path
 
-ASSETS = Path(__file__).resolve().parent.parent / "assets"
+ASSETS = Path(__file__).resolve().parent
 
 # palet utama
 UNGU, TEAL, PEACH, PINK, KUNING = "#6C5CE7", "#00B8A9", "#FFB677", "#FF7EB6", "#FFD84D"
@@ -38,7 +39,7 @@ def html(s: str):
 
 @lru_cache(maxsize=None)
 def icon_src(nama: str) -> str:
-    data = (ASSETS / "icons" / f"{nama}.png").read_bytes()
+    data = (ASSETS / f"{nama}.png").read_bytes()
     return "data:image/png;base64," + base64.b64encode(data).decode()
 
 
