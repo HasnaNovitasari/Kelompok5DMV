@@ -6,11 +6,11 @@ st.set_page_config(page_title="Kenali Stroke", page_icon="🧠", layout="wide", 
 inject_css()
 
 halaman = [
-    st.Page("views/beranda.py", title="Beranda", icon=":material/home:", default=True),
-    st.Page("views/mengenal.py", title="Mengenal Stroke", icon=":material/psychology:"),
-    st.Page("views/faktor.py", title="Faktor Risiko", icon=":material/insights:"),
-    st.Page("views/cek_risiko.py", title="Cek Risiko", icon=":material/favorite:"),
-    st.Page("views/tentang.py", title="Tentang", icon=":material/info:"),
+    st.Page("beranda.py", title="Beranda", icon=":material/home:", default=True),
+    st.Page("mengenal.py", title="...", ...),
+    st.Page("faktor.py", title="...", ...),
+    st.Page("cek_risiko.py", title="...", ...),
+    st.Page("tentang.py", title="...", ...),
 ]
 nav = st.navigation(halaman)
 
