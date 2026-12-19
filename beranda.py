@@ -3,8 +3,8 @@ import random
 import plotly.graph_objects as go
 import streamlit as st
 
-from utils.data import LABEL_USIA, load_raw, pct_stroke
-from utils.ui import PLOT_CFG, UNGU, PASTEL, angka, html, icon, kpi, sapaan, seksi
+from data import LABEL_USIA, load_raw, pct_stroke
+from ui import PLOT_CFG, UNGU, PASTEL, angka, html, icon, kpi, sapaan, seksi
 
 df = load_raw()
 n, kasus = len(df), int(df.stroke.sum())
