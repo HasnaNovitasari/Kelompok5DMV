@@ -19,7 +19,7 @@ with kiri:
     with a:
         sapaan("Halo! 👋 Yuk kenali stroke lebih dekat", f"<b>{angka(n, 0)} data pasien</b> siap dijelajahi")
     with b:
-        st.page_link("views/cek_risiko.py", label="Cek risikomu →", icon=":material/favorite:")
+        st.page_link("cek_risiko.py", label="Cek risikomu →", icon=":material/favorite:")
 
     k = st.columns(4)
     kartu = [
