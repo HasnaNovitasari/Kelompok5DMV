@@ -2,9 +2,9 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-from utils.data import (DESK_MODEL, IKON_MODEL, LABEL, URUT_MODEL, bmi_median, jalur_dt, kontribusi, load_meta, nilai_acuan,
+from data import (DESK_MODEL, IKON_MODEL, LABEL, URUT_MODEL, bmi_median, jalur_dt, kontribusi, load_meta, nilai_acuan,
                         skor, tetangga_knn, threshold)
-from utils.ui import MERAH, PLOT_CFG, TEAL, UNGU, angka, html, icon, sapaan, seksi
+from ui import MERAH, PLOT_CFG, TEAL, UNGU, angka, html, icon, sapaan, seksi
 
 meta = load_meta()[0]["metrik"]
 PILIHAN = ["LR", "DT", "RF", "KNN", "XGB"]  # urutan tombol metode
