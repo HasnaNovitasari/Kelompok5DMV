@@ -43,7 +43,7 @@ DESK_MODEL = {
 
 @st.cache_data
 def load_raw() -> pd.DataFrame:
-    df = pd.read_csv(BASE / "data" / "healthcare-dataset-stroke-data.csv").drop(columns=["id"])
+    df = pd.read_csv(BASE / "healthcare-dataset-stroke-data.csv").drop(columns=["id"])
     df["kelompok_usia"] = pd.cut(df["age"], bins=BATAS_USIA, labels=LABEL_USIA, right=False,
                                  include_lowest=True).astype(str)
     return df
