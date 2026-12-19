@@ -51,16 +51,14 @@ def load_raw() -> pd.DataFrame:
 
 @st.cache_resource
 def load_models():
-    return {k: joblib.load(BASE / "models" / f"{k}.joblib") for k in URUT_MODEL}
-
+    return {k: joblib.load(BASE / f"{k}.joblib") for k in URUT_MODEL}
 
 @st.cache_data
 def load_meta():
-    meta = json.load(open(BASE / "models" / "metrics.json"))
-    med = pd.read_csv(BASE / "models" / "bmi_median.csv")
-    train = pd.read_csv(BASE / "models" / "train_imputed.csv")
+    meta = json.load(open(BASE / "metrics.json"))
+    med = pd.read_csv(BASE / "bmi_median.csv")
+    train = pd.read_csv(BASE / "train_imputed.csv")
     return meta, med, train
-
 
 def kelompok_usia(age: float) -> str:
     return str(pd.cut([age], bins=BATAS_USIA, labels=LABEL_USIA, right=False, include_lowest=True)[0])
