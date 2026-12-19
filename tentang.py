@@ -1,8 +1,8 @@
 import plotly.graph_objects as go
 import streamlit as st
 
-from utils.data import IKON_MODEL, URUT_MODEL, load_meta, load_raw
-from utils.ui import MERAH, PLOT_CFG, TEAL, UNGU, angka, html, icon, sapaan, seksi
+from data import IKON_MODEL, URUT_MODEL, load_meta, load_raw
+from ui import MERAH, PLOT_CFG, TEAL, UNGU, angka, html, icon, sapaan, seksi
 
 meta = load_meta()[0]
 mt = meta["metrik"]
