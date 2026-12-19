@@ -1,6 +1,6 @@
 import streamlit as st
 
-from utils.ui import html, icon, sapaan, seksi
+from ui import html, icon, sapaan, seksi
 
 sapaan("Mengenal Stroke 🧠", "kenali, cegah, dan bertindak cepat")
 
