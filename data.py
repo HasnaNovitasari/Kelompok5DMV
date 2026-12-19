@@ -6,8 +6,9 @@ import joblib
 import numpy as np
 import pandas as pd
 import streamlit as st
+from pathlib import Path
 
-BASE = Path(__file__).resolve().parent.parent
+BASE = Path(__file__).resolve().parent
 BATAS_USIA = [0, 2, 5, 12, 18, 30, 45, 60, float("inf")]
 LABEL_USIA = ["0 - <2", "2 - <5", "5 - <12", "12 - <18", "18 - <30", "30 - <45", "45 - <60", "60+"]
 URUT_MODEL = ["RF", "DT", "LR", "KNN", "XGB"]
