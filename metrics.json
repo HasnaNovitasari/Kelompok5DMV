@@ -1,0 +1,77 @@
+{
+  "metrik": {
+    "LR": {
+      "nama": "Regresi Logistik",
+      "handling": "SMOTE",
+      "threshold": 0.565335,
+      "recall": 0.76,
+      "precision": 0.15384615384615385,
+      "f2": 0.4250559284116331,
+      "pr_auc": 0.2702158916827726,
+      "roc_auc": 0.8426954732510287,
+      "tp": 38,
+      "fn": 12,
+      "fp": 209,
+      "tn": 763
+    },
+    "DT": {
+      "nama": "Decision Tree",
+      "handling": "Tanpa penanganan (baseline)",
+      "threshold": 0.051423,
+      "recall": 0.84,
+      "precision": 0.14634146341463414,
+      "f2": 0.43121149897330596,
+      "pr_auc": 0.18206677890544276,
+      "roc_auc": 0.8314814814814815,
+      "tp": 42,
+      "fn": 8,
+      "fp": 245,
+      "tn": 727
+    },
+    "KNN": {
+      "nama": "K-Nearest Neighbors",
+      "handling": "Borderline-SMOTE",
+      "threshold": 0.525253,
+      "recall": 0.68,
+      "precision": 0.12878787878787878,
+      "f2": 0.36637931034482757,
+      "pr_auc": 0.13353749059049172,
+      "roc_auc": 0.7973148148148148,
+      "tp": 34,
+      "fn": 16,
+      "fp": 230,
+      "tn": 742
+    },
+    "RF": {
+      "nama": "Random Forest",
+      "handling": "Class weight (balanced_subsample)",
+      "threshold": 0.524838,
+      "recall": 0.78,
+      "precision": 0.17256637168141592,
+      "f2": 0.45774647887323944,
+      "pr_auc": 0.23571726923851885,
+      "roc_auc": 0.8322633744855967,
+      "tp": 39,
+      "fn": 11,
+      "fp": 187,
+      "tn": 785
+    },
+    "XGB": {
+      "nama": "XGBoost",
+      "handling": "scale_pos_weight (19,54)",
+      "threshold": 0.266856,
+      "recall": 0.8,
+      "precision": 0.11594202898550725,
+      "f2": 0.3669724770642202,
+      "pr_auc": 0.219846648861967,
+      "roc_auc": 0.8237448559670781,
+      "tp": 40,
+      "fn": 10,
+      "fp": 305,
+      "tn": 667
+    }
+  },
+  "n_train": 4088,
+  "n_test": 1022,
+  "spw": 19.542713567839197
+}

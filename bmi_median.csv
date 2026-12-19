@@ -1,0 +1,18 @@
+gender,age_group,median_bmi
+Female,0 - <2,17.85
+Female,2 - <5,17.9
+Female,5 - <12,18.65
+Female,12 - <18,23.5
+Female,18 - <30,26.2
+Female,30 - <45,29.1
+Female,45 - <60,29.9
+Female,60+,29.4
+Male,0 - <2,19.1
+Male,2 - <5,18.1
+Male,5 - <12,18.3
+Male,12 - <18,23.2
+Male,18 - <30,26.9
+Male,30 - <45,30.4
+Male,45 - <60,31.05
+Male,60+,29.4
+Other,18 - <30,22.4
