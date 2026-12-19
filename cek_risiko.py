@@ -8,9 +8,7 @@ from ui import MERAH, PLOT_CFG, TEAL, UNGU, angka, html, icon, sapaan, seksi
 
 meta = load_meta()[0]["metrik"]
 PILIHAN = ["LR", "DT", "RF", "KNN", "XGB"]  # urutan tombol metode
-sapaan("Cek Risiko Stroke 🩺", "isi 10 data, pilih metode, lalu lihat skornya")
-html("""<div class="disclaimer">⚠️ Ini alat edukasi dari tugas kuliah, <b>bukan alat diagnosis</b>.
-Hasilnya tidak menggantikan pemeriksaan dokter.</div>""")
+sapaan("Cek Risiko Stroke 🩺", "isi, pilih metode, lalu lihat skornya")
 st.write("")
 
 
