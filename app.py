@@ -1,6 +1,6 @@
 import streamlit as st
 
-from utils.ui import inject_css
+from ui import inject_css
 
 st.set_page_config(page_title="Kenali Stroke", page_icon="🧠", layout="wide", initial_sidebar_state="auto")
 inject_css()
