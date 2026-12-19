@@ -3,8 +3,8 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
-from utils.data import LABEL, LABEL_USIA, load_raw, pct_stroke
-from utils.ui import MERAH, PEACH, PLOT_CFG, TEAL, UNGU, angka, html, insight, sapaan, seksi
+from data import LABEL, LABEL_USIA, load_raw, pct_stroke
+from ui import MERAH, PEACH, PLOT_CFG, TEAL, UNGU, angka, html, insight, sapaan, seksi
 
 df_all = load_raw()
 sapaan("Apa yang memperparah risiko? 🔍", "semua grafik dihitung langsung dari data dan ikut filter")
