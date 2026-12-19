@@ -35,9 +35,9 @@ with kiri:
     seksi("Topik hari ini", "books")
     t = st.columns(3)
     topik = [
-        ("ungu", "brain", "Apa itu stroke?", "Jenis, gejala BE-FAST, dan kenapa tiap menit berharga.", "views/mengenal.py", "Pelajari"),
-        ("teal", "chartup", "Faktor pemicu risiko", "Jelajahi faktor dari 5.110 pasien secara interaktif.", "views/faktor.py", "Jelajahi"),
-        ("pink", "stethoscope", "Coba cek risikomu", "Isi 10 data, pilih metode, lihat skornya.", "views/cek_risiko.py", "Mulai cek"),
+    ("ungu", "brain", "Apa itu stroke?", "Jenis, gejala BE-FAST, dan kenapa tiap menit berharga.", "mengenal.py", "Pelajari"),
+    ("teal", "chartup", "Faktor pemicu risiko", "Jelajahi faktor dari 5.110 pasien secara interaktif.", "faktor.py", "Jelajahi"),
+    ("pink", "stethoscope", "Coba cek risikomu", "Isi 10 data, pilih metode, lihat skornya.", "cek_risiko.py", "Mulai cek"),
     ]
     for col, (w, ik, jd, ds, pg, tombol) in zip(t, topik):
         with col:
