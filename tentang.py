@@ -79,12 +79,3 @@ dengan alarm palsu paling sedikit di antara model yang recall-nya tinggi ({mt['R
 Decision Tree menangkap lebih banyak ({mt['DT']['tp']}), tapi alarm palsunya juga lebih banyak ({mt['DT']['fp']}).</p>
 <p style="margin-top:.6rem">Precision semua model masih rendah (12–17%). Artinya model cocok sebagai <b>penyaring awal</b>
 untuk menentukan siapa yang perlu diperiksa lebih lanjut, bukan sebagai diagnosis.</p></div>""")
-
-seksi("Tim", "grad")
-cols = st.columns(3)
-for col, ik in zip(cols, ["woman", "man", "woman"]):
-    with col:
-        html(f"""<div class="card" style="text-align:center">{icon(ik, 72)}<h4>Nama anggota</h4>
-<p>NRP —</p></div>""")
-html("""<p style="text-align:center;color:#9A97B0;font-size:.8rem;margin-top:1.2rem">Final Project Data Mining dan Visualisasi B ·
-Departemen Statistika ITS · Ikon: Microsoft Fluent Emoji (MIT)</p>""")
